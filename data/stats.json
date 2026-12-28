@@ -1,11 +1,11 @@
 {
   "repos": 6,
   "stars": 0,
-  "commits": 104,
+  "commits": 101,
   "prs": 0,
   "followers": 3,
   "following": 3,
-  "contributions": 317,
+  "contributions": 313,
   "bars": [
     0.73,
     0.61,
@@ -41,10 +41,10 @@
   "display": {
     "repos": "6",
     "stars": "0",
-    "commits": "104",
+    "commits": "101",
     "prs": "0",
     "followers": "3",
     "following": "3",
-    "contributions": "317"
+    "contributions": "313"
   }
 }
